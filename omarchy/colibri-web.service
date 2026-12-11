@@ -1,0 +1,14 @@
+[Unit]
+Description=Colibri web service (http://127.0.0.1:8090)
+After=network-online.target
+
+[Service]
+Type=simple
+ExecStart=%h/.local/bin/colibri-web run
+ExecStop=%h/.local/bin/colibri-web stop
+Restart=on-failure
+RestartSec=10
+TimeoutStopSec=90
+
+[Install]
+WantedBy=default.target

@@ -1,0 +1,3 @@
+#!/bin/sh
+# colibri-web: Colibri as a web service on localhost:8090 (no window needed). See: colibri-web --help
+exec python3 "${COLIBRI_WEB_HOME:-$HOME/.local/share/colibri-app}/colibri_web.py" "$@"

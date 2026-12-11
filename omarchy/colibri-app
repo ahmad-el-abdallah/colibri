@@ -1,0 +1,3 @@
+#!/bin/sh
+# Must be the system Python: the mise python shim cannot import gi (GTK/WebKit).
+exec /usr/bin/python3 "$HOME/.local/share/colibri-app/colibri_app.py" "$@"
